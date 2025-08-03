@@ -312,6 +312,7 @@ public class Library {
             System.out.print("Digite sua senha: ");
             String senha = new Scanner(System.in).nextLine();
             // Aqui, você pode verificar se o login é válido
+            System.out.println("cool");
 
 
             User user = new User(email,senha);
